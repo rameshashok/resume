@@ -1,0 +1,232 @@
+%-------------------------
+% Jake's Resume Template
+% Based on: https://github.com/jakegut/resume
+%-------------------------
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Ramesh Ashok} \\ \vspace{1pt}
+    \small Chennai, India $|$
+    \href{mailto:contactrameshashok@gmail.com}{\underline{contactrameshashok@gmail.com}} $|$
+    080560 40357 $|$
+    \href{https://linkedin.com/in/ramesh-ashok}{\underline{linkedin.com/in/ramesh-ashok}} $|$
+    \href{https://github.com/rameshashok}{\underline{github.com/rameshashok}}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\small{Accomplished Full-Stack Developer with 5+ years of expertise building scalable Spring Boot microservices and Angular applications for enterprise airline platforms. Leverages AI-assisted development tools including GitHub Copilot, Claude Code, and Amazon Q/Kiro to deliver higher quality software faster. Proven track record of measurable performance improvements and exceptional system reliability across international airline clients.}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Full-Stack Developer (Spring Boot + Angular)}{Jan 2022 -- Present}
+      {Tata Consultancy Services}{Chennai, India}
+      \resumeItemListStart
+        \resumeItem{\textbf{Air France--KLM Internal Agency \& Company Database Platform (2026--Present):} Developing a full-stack internal data management tool using Spring Boot and Angular, serving as a central agency and company registry consumed by multiple internal systems across Air France and KLM}
+        \resumeItem{Built RESTful Spring Boot APIs for managing agency profiles, company records, and contractual data used by downstream airline operational tools}
+        \resumeItem{Developed Angular 17 frontend with reactive forms, NgRx state management, and Angular Material for internal users to manage and query agency and company data}
+        \resumeItem{Designed normalized PostgreSQL schemas to support complex agency-company relationships and multi-system data consumption}
+        \resumeItem{Implemented observability using OpenTelemetry and Application Insights to monitor API health and data integrity across integrated systems}
+        \resumeItem{Leveraged GitHub Copilot, Claude Code, and Amazon Q/Kiro throughout development, significantly accelerating feature delivery and improving code quality}
+        \resumeItem{Used Rust Token Killer (RTK) for AI context management and token optimization, and configured MCP server agents to automate repetitive development workflows}
+        \resumeItem{\textbf{Jazeera Airways B2C Platform (2025):} Architected enterprise-grade Spring Boot microservices with GraphQL integration for airline booking platform}
+        \resumeItem{Achieved 35\% reduction in application startup time and 50\% memory optimization through Spring Boot configuration tuning}
+        \resumeItem{Improved API response times by 25\% implementing Spring Cache with Redis and optimized database connection pooling}
+        \resumeItem{Eliminated N+1 query bottlenecks using Spring Data JPA optimization, reducing database calls by 60\%}
+        \resumeItem{Enhanced system resilience with circuit breaker patterns using Resilience4j and Spring Boot Actuator}
+        \resumeItem{\textbf{British Airways NDC Platform (2022--2024):} Engineered microservices-based backend for British Airways (IAG) using Spring Boot and PostgreSQL}
+        \resumeItem{Leveraged AWS services (EC2, S3) for deployment, achieving 99.9\% system uptime and 25\% faster performance}
+        \resumeItem{Enhanced database performance by optimizing queries and designing efficient schemas, reducing data latency by 15\%}
+        \resumeItem{Integrated RESTful APIs with third-party platforms like Amadeus GDS for seamless service functionality}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Backend Developer}{Aug 2021 -- Jan 2022}
+      {Bloomlync Technology}{Chennai, India}
+      \resumeItemListStart
+        \resumeItem{Modernized legacy systems with Spring Boot and AWS Lambda, reducing system errors by 20\%}
+        \resumeItem{Designed high-performance RESTful APIs with PostgreSQL integration for superior data retrieval}
+        \resumeItem{Maintained 100\% delivery timeline adherence across all client projects with exceptional quality standards}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Engineering Intern}{Oct 2020 -- June 2021}
+      {Oracle Cerner}{Bengaluru, India}
+      \resumeItemListStart
+        \resumeItem{Developed comprehensive full-stack Blog Module for RCCREDIT.com using Spring Boot, React, and MongoDB}
+        \resumeItem{Optimized database operations and API integrations for enhanced system reliability and performance}
+        \resumeItem{Delivered detailed technical documentation following industry-standard Agile development practices}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {IoT Intern}{May 2017 -- July 2017}
+      {Amtex Systems}{Chennai, India}
+      \resumeItemListStart
+        \resumeItem{Worked on IoT automation project for American School, Chennai, improving communication efficiency by 30\%}
+        \resumeItem{Used JavaScript and integrated data visualizations for real-time announcement systems}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {SRM Institute of Science And Technology}{Chennai, India}
+      {M.Tech in Artificial Intelligence and Data Science (Working Professionals)}{2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Part-time program designed for working professionals, pursued alongside full-time industry role}
+        \resumeItem{Specializing in machine learning algorithms, data analytics, and deep learning}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {SRM Institute of Science And Technology}{Chennai, India}
+      {MCA in Computer Applications}{2018 -- June 2021}
+      \resumeItemListStart
+        \resumeItem{Completed intensive Machine Learning Bootcamp at NIT Trichy}
+        \resumeItem{Gained hands-on expertise with TensorFlow and Keras frameworks}
+        \resumeItem{Strong foundation in software engineering principles}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{StayAwake -- Driver Drowsiness Detection} $|$ \emph{React Native, Expo, MediaPipe, TensorFlow.js, face-api.js}}{}
+          \resumeItemListStart
+            \resumeItem{Cross-platform mobile/web app using front camera and on-device ML to detect driver drowsiness and trigger alerts in real time}
+            \resumeItem{Web: MediaPipe FaceLandmarker (478-point, WASM); Native: face-api.js TinyFaceDetector + TensorFlow.js CPU backend}
+            \resumeItem{Computes Eye Aspect Ratio (EAR) with personal calibration baseline; alerts on eye closure $>$2s or blink rate $<$8/min via sound + vibration}
+            \resumeItem{Live at \href{https://stayawake-alpha.vercel.app/}{\underline{stayawake-alpha.vercel.app}}}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Terminal Parcel Sorter} $|$ \emph{Quarkus, Kafka, Angular 19, PostgreSQL, RAG, pgvector}}{}
+          \resumeItemListStart
+            \resumeItem{Built a full-stack terminal parcel sorting system with Quarkus 3 backend, Kafka event streaming, and Angular 19 + Angular Material frontend}
+            \resumeItem{Integrated quarkus-langchain4j with OpenRouter and langchain4j-pgvector for RAG-based AI assistance using Supabase pgvector}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{E-Commerce Platform} $|$ \emph{Spring Boot, React, TypeScript, Tailwind CSS, PostgreSQL, Docker}}{}
+          \resumeItemListStart
+            \resumeItem{Full-stack e-commerce application with Spring Boot REST API backend handling authentication, product management, and order processing}
+            \resumeItem{React + TypeScript frontend with JWT auth, shopping cart, product search, and responsive gradient UI integrated with Spring Boot APIs}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Flight Booking App} $|$ \emph{Spring Boot, Angular Material, PostgreSQL, Docker Compose}}{}
+          \resumeItemListStart
+            \resumeItem{End-to-end flight booking application with Spring Boot backend, Angular Material UI, and PostgreSQL, containerized with Docker Compose}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{TechUtsav Registration System} $|$ \emph{Angular, Firebase, JavaScript}}{2021}
+          \resumeItemListStart
+            \resumeItem{Scalable event registration platform for SRM College Tech Symposium with custom domain deployment via GoDaddy}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+%-----------TECHNOLOGIES-----------
+\section{Technologies}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming Languages}{: Java, TypeScript, SQL} \\
+     \textbf{Spring Framework}{: Spring Boot, Spring MVC, Spring Data JPA, Spring Security, Spring Cache} \\
+     \textbf{Frontend}{: Angular 17, TypeScript, NgRx, RxJS, Angular Material, HTML5, CSS3} \\
+     \textbf{APIs \& Integration}{: REST APIs, Spring REST, Microservices Architecture, GraphQL with Spring Boot} \\
+     \textbf{Databases}{: PostgreSQL, MongoDB, Oracle DB, Spring Data JPA, Hibernate} \\
+     \textbf{Cloud \& DevOps}{: AWS (EC2, S3, Lambda), Docker, Jenkins, GitHub Actions, Spring Boot Actuator} \\
+     \textbf{AI Dev Tools}{: GitHub Copilot, Claude Code, Amazon Q, Amazon Kiro, RTK (Rust Token Killer), MCP Server Agents} \\
+     \textbf{Tools \& Practices}{: Git, Agile, TDD, CI/CD, Maven, Gradle, Redux Toolkit (RTK), Spring Boot Testing}
+    }}
+ \end{itemize}
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     Spring Boot Certification -- Udemy \\
+     AWS Solutions Architect Associate (In Progress) \\
+     PostgreSQL Database Fundamentals -- Coursera \\
+     Advanced Java Programming -- NIIT \\
+     Python Development -- NIIT
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}
